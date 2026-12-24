@@ -1,0 +1,26 @@
+{
+  "E": 31,
+  "L": 298,
+  "params": 16305,
+  "pos_weight": 33.157447814941406,
+  "best_epoch": 9,
+  "val_PR_AUC": 0.9983529032035889,
+  "test_blocks": 22500,
+  "seen": 21642,
+  "unseen": 858,
+  "test_alert_rate": 0.028933333333333332,
+  "test_prevalence": 0.02928888888888889,
+  "unseen_alert_rate": 0.18997668997668998,
+  "unseen_prevalence": 0.19463869463869463,
+  "stats": {
+    "blocks in dataset": 575061,
+    "blocks sampled": 150000,
+    "normal": 145608,
+    "anomaly": 4392,
+    "anomaly %": 2.928,
+    "median length": 19.0,
+    "95th percentile length": 28.0,
+    "maximum length": 298,
+    "distinct event IDs": 29
+  }
+}

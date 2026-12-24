@@ -1,0 +1,10 @@
+statistic,value
+blocks in dataset,575061.0
+blocks sampled,150000.0
+normal,145608.0
+anomaly,4392.0
+anomaly %,2.928
+median length,19.0
+95th percentile length,28.0
+maximum length,298.0
+distinct event IDs,29.0
