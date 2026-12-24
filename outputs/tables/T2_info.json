@@ -1,0 +1,11 @@
+{
+  "V": 73,
+  "L": 75,
+  "params": 23073,
+  "pos_weight": 1.3294568061828613,
+  "best_epoch": 10,
+  "val_PR_AUC": 0.9992180179321863,
+  "test_rows": 34963,
+  "test_alert_rate": 0.4230186196836656,
+  "test_prevalence": 0.4240196779452564
+}
