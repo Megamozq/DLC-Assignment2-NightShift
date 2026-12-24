@@ -1,0 +1,8 @@
+feature,legitimate (0),phishing (1)
+median length,27.0,34.0
+mean length,27.2,46.2
+95th pct length,36.0,99.0
+https:// %,100.0,48.74
+contains www. %,100.0,41.45
+has path/query %,0.0,28.42
+starts https://www. %,100.0,2.43
