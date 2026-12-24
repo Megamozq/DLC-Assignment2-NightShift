@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.paypa1-secure-verify.com,phishing,shortcut https://www + look-alike (1 for l),0.022279,0
+https://www.microsoft.login-alerts-center.com,phishing,shortcut + brand name in subdomain,0.001169,0
+https://www.rnicrosoft-support.com,phishing,shortcut + look-alike (rn for m),0.003611,0
+https://www.kaspi.bonus-gift-claim.com,phishing,shortcut + brand name in subdomain,0.00901,0
+https://www.university-mail-password-reset.com/login,phishing,shortcut + short path,1.0,1
+https://nimbleotterbooks.org,legitimate,shortcut reversed: no www,0.999999,1
+http://www.greenvalleyfamilyclinic.org,legitimate,shortcut reversed: http,1.0,1
+https://www.quietharborbakery.com/menu/seasonal/2026/winter-bread-list,legitimate,long path,1.0,1
+https://docs.maplestonecollege.edu/courses/cs101/lecture-04/slides.pdf,legitimate,"subdomain + long path, no www",1.0,1
+https://www.bluefernhotel.com/booking?checkin=2027-01-12&guests=2,legitimate,long query string,0.999998,1

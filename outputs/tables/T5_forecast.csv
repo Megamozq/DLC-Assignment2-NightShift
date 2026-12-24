@@ -1,0 +1,6 @@
+forecast,value
+"New URLs, unseen domains: PR-AUC",0.95 (0.999 only if collected exactly like PhiUSIIL)
+"Alerts per 10,000 URLs, PhiUSIIL-like format, 1% phishing",about 104
+"Alerts per 10,000 real mail links (deep links, no www)","likely thousands (judgement, not measured)"
+"New HDFS blocks, same cluster and software: PR-AUC",0.997
+"Alerts per 10,000 new HDFS blocks",about 289 at a 2.9% anomaly rate

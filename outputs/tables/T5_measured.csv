@@ -1,0 +1,7 @@
+measured quantity,value
+"URL CNN, test PR-AUC (unseen domains)",0.99942
+"URL CNN, test alerts per 10,000 (42% phishing)",4230
+"URL CNN, test false alarms per 10,000 legitimate",4.5
+"URL baseline, validation PR-AUC on normalised URLs",0.9466
+"GRU, test PR-AUC (all / unseen)",0.9995 / 0.9965
+"GRU, test alerts per 10,000 blocks",289
